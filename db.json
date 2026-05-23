@@ -1,0 +1,66 @@
+{
+  "books": [
+    {
+      "id": "1",
+      "title": "The Great Gatsby",
+      "author": "F. Scott Fitzgerald",
+      "genre": "Fiction",
+      "year": 1925,
+      "description": "A story of the fabulously wealthy Jay Gatsby and his love for Daisy Buchanan.",
+      "cover": "https://covers.openlibrary.org/b/id/8432472-L.jpg"
+    },
+    {
+      "id": "2",
+      "title": "1984",
+      "author": "George Orwell",
+      "genre": "Dystopia",
+      "year": 1949,
+      "description": "A dystopian novel about a totalitarian society ruled by Big Brother.",
+      "cover": "https://covers.openlibrary.org/b/id/8575708-L.jpg"
+    },
+    {
+      "id": "3",
+      "title": "A Brief History of Time",
+      "author": "Stephen Hawking",
+      "genre": "Science",
+      "year": 1988,
+      "description": "An exploration of cosmology, black holes, and the nature of time.",
+      "cover": "https://covers.openlibrary.org/b/id/8739161-L.jpg"
+    },
+    {
+      "id": "4",
+      "title": "Sapiens",
+      "author": "Yuval Noah Harari",
+      "genre": "History",
+      "year": 2011,
+      "description": "A brief history of humankind from the Stone Age to the present.",
+      "cover": "https://covers.openlibrary.org/b/id/8739162-L.jpg"
+    },
+    {
+      "id": "5",
+      "title": "Dune",
+      "author": "Frank Herbert",
+      "genre": "Fiction",
+      "year": 1965,
+      "description": "An epic science fiction novel set in a distant future.",
+      "cover": "https://covers.openlibrary.org/b/id/8739163-L.jpg"
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "name": "Admin User",
+      "email": "admin@library.com",
+      "password": "admin123",
+      "role": "admin"
+    },
+    {
+      "id": "2",
+      "name": "Normal User",
+      "email": "user@library.com",
+      "password": "user123",
+      "role": "user"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
